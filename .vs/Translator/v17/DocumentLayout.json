@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lel07\\source\\repos\\Translator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C665E5-3D06-4F2A-9318-B35B965A0202}|Translator\\Translator.csproj|c:\\users\\lel07\\source\\repos\\translator\\translator\\pages\\studymodepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C665E5-3D06-4F2A-9318-B35B965A0202}|Translator\\Translator.csproj|solutionrelative:translator\\pages\\studymodepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C665E5-3D06-4F2A-9318-B35B965A0202}|Translator\\Translator.csproj|C:\\Users\\lel07\\source\\repos\\Translator\\translator\\pages\\studymodepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2C665E5-3D06-4F2A-9318-B35B965A0202}|Translator\\Translator.csproj|solutionrelative:translator\\pages\\studymodepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C665E5-3D06-4F2A-9318-B35B965A0202}|Translator\\Translator.csproj|C:\\Users\\lel07\\source\\repos\\Translator\\translator\\pages\\mainmenuview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2C665E5-3D06-4F2A-9318-B35B965A0202}|Translator\\Translator.csproj|solutionrelative:translator\\pages\\mainmenuview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C665E5-3D06-4F2A-9318-B35B965A0202}|Translator\\Translator.csproj|C:\\Users\\lel07\\source\\repos\\Translator\\translator\\pages\\mainmenuview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C665E5-3D06-4F2A-9318-B35B965A0202}|Translator\\Translator.csproj|solutionrelative:translator\\pages\\mainmenuview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C665E5-3D06-4F2A-9318-B35B965A0202}|Translator\\Translator.csproj|C:\\Users\\lel07\\source\\repos\\Translator\\translator\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2C665E5-3D06-4F2A-9318-B35B965A0202}|Translator\\Translator.csproj|solutionrelative:translator\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudyModePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lel07\\source\\repos\\Translator\\Translator\\Pages\\StudyModePage.xaml.cs",
+              "RelativeDocumentMoniker": "Translator\\Pages\\StudyModePage.xaml.cs",
+              "ToolTip": "C:\\Users\\lel07\\source\\repos\\Translator\\Translator\\Pages\\StudyModePage.xaml.cs",
+              "RelativeToolTip": "Translator\\Pages\\StudyModePage.xaml.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAmwLUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T11:56:37.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudyModePage.xaml",
+              "DocumentMoniker": "C:\\Users\\lel07\\source\\repos\\Translator\\Translator\\Pages\\StudyModePage.xaml",
+              "RelativeDocumentMoniker": "Translator\\Pages\\StudyModePage.xaml",
+              "ToolTip": "C:\\Users\\lel07\\source\\repos\\Translator\\Translator\\Pages\\StudyModePage.xaml",
+              "RelativeToolTip": "Translator\\Pages\\StudyModePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T11:56:37.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainMenuView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lel07\\source\\repos\\Translator\\Translator\\Pages\\MainMenuView.xaml.cs",
+              "RelativeDocumentMoniker": "Translator\\Pages\\MainMenuView.xaml.cs",
+              "ToolTip": "C:\\Users\\lel07\\source\\repos\\Translator\\Translator\\Pages\\MainMenuView.xaml.cs",
+              "RelativeToolTip": "Translator\\Pages\\MainMenuView.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwB0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T08:33:06.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainMenuView.xaml",
+              "DocumentMoniker": "C:\\Users\\lel07\\source\\repos\\Translator\\Translator\\Pages\\MainMenuView.xaml",
+              "RelativeDocumentMoniker": "Translator\\Pages\\MainMenuView.xaml",
+              "ToolTip": "C:\\Users\\lel07\\source\\repos\\Translator\\Translator\\Pages\\MainMenuView.xaml",
+              "RelativeToolTip": "Translator\\Pages\\MainMenuView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T08:31:41.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lel07\\source\\repos\\Translator\\Translator\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Translator\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\lel07\\source\\repos\\Translator\\Translator\\MainWindow.xaml",
+              "RelativeToolTip": "Translator\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-30T08:17:29.079Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

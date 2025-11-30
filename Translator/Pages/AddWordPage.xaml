@@ -1,0 +1,61 @@
+﻿<Page x:Class="Translator.Pages.AddWordPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Translator.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AddWordPage" Background="White">
+    <Grid>
+        <StackPanel VerticalAlignment="Center" 
+                    HorizontalAlignment="Center"
+                    Width="350"
+                    Margin="20">
+
+            <TextBlock Text="Добавить Новое Слово и Перевод"
+                       FontSize="20"
+                       FontWeight="Bold"
+                       Margin="0,0,0,30"
+                       HorizontalAlignment="Center"
+                       Foreground="#FF176B87"/>
+
+            <TextBlock Text="Слово для изучения"
+                       Margin="0,10,0,5"/>
+            <TextBox x:Name="tbWord"
+                     Height="30"
+                     Padding="5"
+                     ToolTip="Введите слово на исходном языке (например, Русский)"/>
+
+            <TextBlock Text="Язык слова"
+                       Margin="0,10,0,5"/>
+            <TextBox x:Name="tbWordLanguage"
+                     Height="30"
+                     Padding="5"
+                     ToolTip="Например, Русский"/>
+            <TextBlock Text="Перевод слова"
+                       Margin="0,10,0,5"/>
+            <TextBox x:Name="tbTranslate"
+                     Height="30"
+                     Padding="5"
+                     ToolTip="Введите перевод слова"/>
+            <TextBlock Text="Язык перевода"
+                       Margin="0,10,0,5"/>
+            <TextBox x:Name="tbTranslateLanguage"
+                     Height="30"
+                     Padding="5"
+                     ToolTip="Например, Английский"/>
+            <TextBlock Text="Категория"
+                       Margin="0,10,0,5"/>
+            <TextBox x:Name="tbCategory"
+                     Height="30"
+                     Padding="5"
+                     ToolTip="Например, Существительные"/>
+            <Button Content="Добавить Слово и Перевод"
+                    Click="AddNewWord_Click"
+                    Margin="0,30,0,0"
+                    Width="Auto"/>
+
+        </StackPanel>
+    </Grid>
+</Page>

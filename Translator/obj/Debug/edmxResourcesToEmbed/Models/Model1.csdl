@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="TranslatorDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Categories">
+    <Key>
+      <PropertyRef Name="CategoryID" />
+    </Key>
+    <Property Name="CategoryID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CategoryName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="Words" Relationship="Self.FK__Words__CategoryI__3F466844" FromRole="Categories" ToRole="Words" />
+  </EntityType>
+  <EntityType Name="Languages">
+    <Key>
+      <PropertyRef Name="LanguagesID" />
+    </Key>
+    <Property Name="LanguagesID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="LanguageName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="Words" Relationship="Self.FK__Words__LanguageI__3E52440B" FromRole="Languages" ToRole="Words" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="Translations">
+    <Key>
+      <PropertyRef Name="TranslationID" />
+    </Key>
+    <Property Name="TranslationID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="SourceWordID" Type="Int32" Nullable="false" />
+    <Property Name="TargetWordID" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Words" Relationship="Self.FK__Translati__Sourc__4222D4EF" FromRole="Translations" ToRole="Words" />
+    <NavigationProperty Name="Words1" Relationship="Self.FK__Translati__Targe__4316F928" FromRole="Translations" ToRole="Words" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="UserID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="TrueWords" Type="Int32" />
+    <Property Name="FalseWords" Type="Int32" />
+  </EntityType>
+  <EntityType Name="Words">
+    <Key>
+      <PropertyRef Name="WordID" />
+    </Key>
+    <Property Name="WordID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="WordText" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="LanguageID" Type="Int32" Nullable="false" />
+    <Property Name="CategoryID" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="Categories" Relationship="Self.FK__Words__CategoryI__3F466844" FromRole="Words" ToRole="Categories" />
+    <NavigationProperty Name="Languages" Relationship="Self.FK__Words__LanguageI__3E52440B" FromRole="Words" ToRole="Languages" />
+    <NavigationProperty Name="Translations" Relationship="Self.FK__Translati__Sourc__4222D4EF" FromRole="Words" ToRole="Translations" />
+    <NavigationProperty Name="Translations1" Relationship="Self.FK__Translati__Targe__4316F928" FromRole="Words" ToRole="Translations" />
+  </EntityType>
+  <Association Name="FK__Words__CategoryI__3F466844">
+    <End Role="Categories" Type="Self.Categories" Multiplicity="1" />
+    <End Role="Words" Type="Self.Words" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Categories">
+        <PropertyRef Name="CategoryID" />
+      </Principal>
+      <Dependent Role="Words">
+        <PropertyRef Name="CategoryID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Words__LanguageI__3E52440B">
+    <End Role="Languages" Type="Self.Languages" Multiplicity="1" />
+    <End Role="Words" Type="Self.Words" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Languages">
+        <PropertyRef Name="LanguagesID" />
+      </Principal>
+      <Dependent Role="Words">
+        <PropertyRef Name="LanguageID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Translati__Sourc__4222D4EF">
+    <End Role="Words" Type="Self.Words" Multiplicity="1" />
+    <End Role="Translations" Type="Self.Translations" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Words">
+        <PropertyRef Name="WordID" />
+      </Principal>
+      <Dependent Role="Translations">
+        <PropertyRef Name="SourceWordID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Translati__Targe__4316F928">
+    <End Role="Words" Type="Self.Words" Multiplicity="1" />
+    <End Role="Translations" Type="Self.Translations" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Words">
+        <PropertyRef Name="WordID" />
+      </Principal>
+      <Dependent Role="Translations">
+        <PropertyRef Name="TargetWordID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="TranslatorDBEntities2" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Categories" EntityType="Self.Categories" />
+    <EntitySet Name="Languages" EntityType="Self.Languages" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="Translations" EntityType="Self.Translations" />
+    <EntitySet Name="Users" EntityType="Self.Users" />
+    <EntitySet Name="Words" EntityType="Self.Words" />
+    <AssociationSet Name="FK__Words__CategoryI__3F466844" Association="Self.FK__Words__CategoryI__3F466844">
+      <End Role="Categories" EntitySet="Categories" />
+      <End Role="Words" EntitySet="Words" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Words__LanguageI__3E52440B" Association="Self.FK__Words__LanguageI__3E52440B">
+      <End Role="Languages" EntitySet="Languages" />
+      <End Role="Words" EntitySet="Words" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Translati__Sourc__4222D4EF" Association="Self.FK__Translati__Sourc__4222D4EF">
+      <End Role="Words" EntitySet="Words" />
+      <End Role="Translations" EntitySet="Translations" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Translati__Targe__4316F928" Association="Self.FK__Translati__Targe__4316F928">
+      <End Role="Words" EntitySet="Words" />
+      <End Role="Translations" EntitySet="Translations" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>
